@@ -1,0 +1,157 @@
+// !$*UTF8*$!
+{
+"archiveVersion" = "1";
+"classes" = {
+};
+"objectVersion" = "56";
+"objects" = {
+"4411227784337DBB3AE28994" = {
+"isa" = "PBXFileReference";
+"path" = "App.swift";
+"lastKnownFileType" = "sourcecode.swift";
+"sourceTree" = "<group>";
+};
+"4CF39EA18983675EBCCFE57B" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "4411227784337DBB3AE28994";
+};
+"38A007151ABE87CC01A5B6E9" = {
+"isa" = "PBXFileReference";
+"path" = "Vozgram.app";
+"explicitFileType" = "wrapper.application";
+"sourceTree" = "BUILT_PRODUCTS_DIR";
+};
+"54FD1711209FB1C078109237" = {
+"isa" = "PBXGroup";
+"path" = "Vozgram";
+"sourceTree" = "<group>";
+"children" = ("4411227784337DBB3AE28994");
+};
+"96DD8D96902E9C5AF3B96B1E" = {
+"isa" = "PBXGroup";
+"name" = "Products";
+"sourceTree" = "<group>";
+"children" = ("38A007151ABE87CC01A5B6E9");
+};
+"191BE3715BAE070C21984028" = {
+"isa" = "PBXGroup";
+"sourceTree" = "<group>";
+"children" = ("54FD1711209FB1C078109237", "96DD8D96902E9C5AF3B96B1E");
+};
+"618F1122C97F2A4F1196BFB7" = {
+"isa" = "PBXSourcesBuildPhase";
+"files" = ("4CF39EA18983675EBCCFE57B");
+"buildActionMask" = 2147483647;
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"7228B63E0150643C7AB55AED" = {
+"isa" = "PBXResourcesBuildPhase";
+"files" = ();
+"buildActionMask" = 2147483647;
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"6DDAA9C0EA5B0E693F0D1C16" = {
+"isa" = "PBXFrameworksBuildPhase";
+"files" = ();
+"buildActionMask" = 2147483647;
+"runOnlyForDeploymentPostprocessing" = 0;
+};
+"89E1FD6268CC0F221A2BE178" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+"SWIFT_VERSION" = "5.0";
+"CLANG_ENABLE_MODULES" = "YES";
+};
+};
+"E6DE6C99132752C914FEF632" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"SDKROOT" = "iphoneos";
+"IPHONEOS_DEPLOYMENT_TARGET" = "16.0";
+"SWIFT_VERSION" = "5.0";
+"CLANG_ENABLE_MODULES" = "YES";
+};
+};
+"A411248851BA55258DE27FCE" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = ("89E1FD6268CC0F221A2BE178", "E6DE6C99132752C914FEF632");
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"7082CC0B6FC1282FCEABD07A" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Debug";
+"buildSettings" = {
+"PRODUCT_BUNDLE_IDENTIFIER" = "xyz.vozgram.mobile";
+"PRODUCT_NAME" = "Vozgram";
+"TARGETED_DEVICE_FAMILY" = "1,2";
+"CODE_SIGN_STYLE" = "Automatic";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+"CURRENT_PROJECT_VERSION" = "1";
+"MARKETING_VERSION" = "0.1.0";
+"INFOPLIST_KEY_NSCameraUsageDescription" = "Камера для фото и звонков.";
+"INFOPLIST_KEY_NSMicrophoneUsageDescription" = "Микрофон для звонков и голосовых сообщений.";
+"INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "Выбор фото для чата.";
+};
+};
+"639A7CA24D39909E713B47F7" = {
+"isa" = "XCBuildConfiguration";
+"name" = "Release";
+"buildSettings" = {
+"PRODUCT_BUNDLE_IDENTIFIER" = "xyz.vozgram.mobile";
+"PRODUCT_NAME" = "Vozgram";
+"TARGETED_DEVICE_FAMILY" = "1,2";
+"CODE_SIGN_STYLE" = "Automatic";
+"GENERATE_INFOPLIST_FILE" = "YES";
+"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+"INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
+"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+"CURRENT_PROJECT_VERSION" = "1";
+"MARKETING_VERSION" = "0.1.0";
+"INFOPLIST_KEY_NSCameraUsageDescription" = "Камера для фото и звонков.";
+"INFOPLIST_KEY_NSMicrophoneUsageDescription" = "Микрофон для звонков и голосовых сообщений.";
+"INFOPLIST_KEY_NSPhotoLibraryUsageDescription" = "Выбор фото для чата.";
+};
+};
+"CA1DA61B2057B9BC70BD3866" = {
+"isa" = "XCConfigurationList";
+"buildConfigurations" = ("7082CC0B6FC1282FCEABD07A", "639A7CA24D39909E713B47F7");
+"defaultConfigurationIsVisible" = 0;
+"defaultConfigurationName" = "Release";
+};
+"0E8A3AD980EC179856012B7E" = {
+"isa" = "PBXNativeTarget";
+"name" = "Vozgram";
+"productName" = "Vozgram";
+"productType" = "com.apple.product-type.application";
+"productReference" = "38A007151ABE87CC01A5B6E9";
+"buildConfigurationList" = "CA1DA61B2057B9BC70BD3866";
+"buildPhases" = ("618F1122C97F2A4F1196BFB7", "7228B63E0150643C7AB55AED", "6DDAA9C0EA5B0E693F0D1C16");
+"buildRules" = ();
+"dependencies" = ();
+};
+"98F54143AB4E86B28C3AFEE0" = {
+"isa" = "PBXProject";
+"attributes" = {
+"LastUpgradeCheck" = "1600";
+};
+"compatibilityVersion" = "Xcode 14.0";
+"developmentRegion" = "ru";
+"knownRegions" = ("ru", "en", "Base");
+"mainGroup" = "191BE3715BAE070C21984028";
+"productRefGroup" = "96DD8D96902E9C5AF3B96B1E";
+"projectDirPath" = "";
+"projectRoot" = "";
+"targets" = ("0E8A3AD980EC179856012B7E");
+"buildConfigurationList" = "A411248851BA55258DE27FCE";
+};
+};
+"rootObject" = "98F54143AB4E86B28C3AFEE0";
+}
