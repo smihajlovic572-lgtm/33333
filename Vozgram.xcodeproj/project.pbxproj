@@ -15,16 +15,6 @@
 "isa" = "PBXBuildFile";
 "fileRef" = "4411227784337DBB3AE28994";
 };
-"28AAD1477D5182D66D4B03B3" = {
-"isa" = "PBXFileReference";
-"path" = "Assets.xcassets";
-"lastKnownFileType" = "folder.assetcatalog";
-"sourceTree" = "<group>";
-};
-"A5FFCA7750C168C09A773013" = {
-"isa" = "PBXBuildFile";
-"fileRef" = "28AAD1477D5182D66D4B03B3";
-};
 "38A007151ABE87CC01A5B6E9" = {
 "isa" = "PBXFileReference";
 "path" = "Vozgram.app";
@@ -35,7 +25,7 @@
 "isa" = "PBXGroup";
 "path" = "Vozgram";
 "sourceTree" = "<group>";
-"children" = ("4411227784337DBB3AE28994", "28AAD1477D5182D66D4B03B3");
+"children" = ("4411227784337DBB3AE28994");
 };
 "96DD8D96902E9C5AF3B96B1E" = {
 "isa" = "PBXGroup";
@@ -56,7 +46,7 @@
 };
 "7228B63E0150643C7AB55AED" = {
 "isa" = "PBXResourcesBuildPhase";
-"files" = ("A5FFCA7750C168C09A773013");
+"files" = ();
 "buildActionMask" = 2147483647;
 "runOnlyForDeploymentPostprocessing" = 0;
 };
@@ -104,7 +94,6 @@
 "INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
 "INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
 "INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
 "CURRENT_PROJECT_VERSION" = "1";
 "MARKETING_VERSION" = "0.1.0";
 "INFOPLIST_KEY_NSCameraUsageDescription" = "Камера для фото и звонков.";
@@ -124,7 +113,6 @@
 "INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
 "INFOPLIST_KEY_UIApplicationSceneManifest_Generation" = "YES";
 "INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
 "CURRENT_PROJECT_VERSION" = "1";
 "MARKETING_VERSION" = "0.1.0";
 "INFOPLIST_KEY_NSCameraUsageDescription" = "Камера для фото и звонков.";
