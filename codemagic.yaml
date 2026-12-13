@@ -1,0 +1,21 @@
+workflows:
+  unsigned-ipa:
+    name: Vozgram IPA
+    instance_type: mac_mini_m2
+    environment:
+      xcode: latest
+    scripts:
+      - name: Build for iPhone
+        script: |
+          set -eu
+          xcodebuild -project Vozgram.xcodeproj -target Vozgram -configuration Release -sdk iphoneos CONFIGURATION_BUILD_DIR="$CM_BUILD_DIR/output" ARCHS=arm64 CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+      - name: Package IPA
+        script: |
+          set -eu
+          mkdir -p package/Payload artifacts
+          test -x output/Vozgram.app/Vozgram
+          ditto output/Vozgram.app package/Payload/Vozgram.app
+          (cd package && /usr/bin/zip -qr -y ../artifacts/Vozgram.ipa Payload)
+          unzip -tq artifacts/Vozgram.ipa
+    artifacts:
+      - artifacts/Vozgram.ipa
